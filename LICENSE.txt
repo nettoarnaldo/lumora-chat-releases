@@ -1,0 +1,58 @@
+CONTRATO DE LICENÇA DE USO — LUMORA CHAT
+
+Copyright (c) 2026 Arnaldo Netto. Todos os direitos reservados.
+
+Este Contrato de Licença de Uso ("Contrato") rege o uso do programa de
+computador Lumora Chat, incluindo o instalador, os arquivos executáveis, o
+código, as imagens, os textos e a documentação que o acompanham ("Software").
+Ao instalar ou utilizar o Software, você concorda com os termos abaixo. Se não
+concordar, não instale nem utilize o Software.
+
+1. PROPRIEDADE
+   O Software é de propriedade exclusiva de Arnaldo Netto ("Autor") e é
+   protegido pela Lei nº 9.609/1998 (Lei do Software), pela Lei nº 9.610/1998
+   (Lei de Direitos Autorais) e pelos tratados internacionais aplicáveis. O
+   Software é licenciado, não vendido.
+
+2. LICENÇA DE USO
+   O Autor concede a você uma licença pessoal, não exclusiva e intransferível
+   para instalar e usar o Software em quantos computadores desejar, para fins
+   próprios ou da sua organização.
+
+3. RESTRIÇÕES
+   Exceto quando a lei expressamente permitir, e salvo autorização prévia e por
+   escrito do Autor, você NÃO pode:
+   (a) copiar, reproduzir ou distribuir o Software a terceiros;
+   (b) vender, alugar, sublicenciar, emprestar ou ceder o Software;
+   (c) modificar, adaptar, traduzir ou criar obras derivadas do Software;
+   (d) fazer engenharia reversa, descompilar ou desmontar o Software, nem
+       tentar de qualquer forma obter o seu código-fonte;
+   (e) remover, ocultar ou alterar avisos de direitos autorais, marcas ou este
+       Contrato;
+   (f) apresentar o Software, no todo ou em parte, como sendo de sua autoria.
+
+4. ATUALIZAÇÕES
+   O Software pode baixar e instalar atualizações automaticamente. As
+   atualizações ficam sujeitas a este mesmo Contrato, salvo se acompanhadas de
+   novos termos.
+
+5. AUSÊNCIA DE GARANTIA
+   O Software é fornecido "no estado em que se encontra", sem garantias de
+   qualquer natureza, expressas ou implícitas, incluindo, sem limitação,
+   garantias de adequação a uma finalidade específica ou de funcionamento
+   ininterrupto ou livre de erros.
+
+6. LIMITAÇÃO DE RESPONSABILIDADE
+   Na máxima extensão permitida pela lei, o Autor não será responsável por
+   quaisquer danos diretos, indiretos, incidentais ou consequentes decorrentes
+   do uso ou da impossibilidade de uso do Software.
+
+7. RESCISÃO
+   Esta licença é rescindida automaticamente se você descumprir qualquer um de
+   seus termos. Em caso de rescisão, você deve desinstalar e apagar todas as
+   cópias do Software.
+
+8. FORO
+   Este Contrato é regido pelas leis da República Federativa do Brasil.
+
+Para autorizações, dúvidas ou licenciamento comercial, contate o Autor.
