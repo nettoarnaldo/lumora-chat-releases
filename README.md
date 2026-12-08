@@ -38,9 +38,37 @@ Depois de instalado, o Lumora Chat se mantém atualizado sozinho:
 
 - Ele verifica esta página de tempos em tempos e, quando há uma versão nova, baixa o instalador e mostra
   uma notificação do Windows.
-- A nova versão é instalada automaticamente **na próxima vez que o computador for ligado**, sem avisos e
-  sem precisar fazer nada. Suas conversas e configurações são mantidas.
+- A nova versão é instalada automaticamente na próxima vez que o computador for ligado ou o Lumora Chat for
+  aberto — sem avisos e sem precisar fazer nada — e o Lumora abre sozinho já atualizado. Suas conversas e
+  configurações são mantidas.
 - É possível desligar isso em **Configurações › Atualizações automáticas**.
+
+---
+
+## Servidor da empresa (opcional, a partir da 4.6.0)
+
+O Lumora Chat funciona sem servidor. Mas, se a rede tiver um computador que fica **sempre ligado** (por
+exemplo, o servidor da empresa), ele pode guardar a lista de **todos** os contatos e repassá-la a cada computador
+que liga. Assim, quem está com o computador desligado aparece em **Offline** para todos — sempre.
+
+- O servidor **não aparece** na lista de usuários: ele é só um serviço, sem janela e sem ícone.
+- Ele inicia junto com o Windows, antes de qualquer login, e se atualiza sozinho.
+- Se o servidor estiver desligado, o Lumora continua funcionando normalmente entre os computadores.
+
+**Instalar no servidor:** abra o **PowerShell como administrador** (botão direito → Executar como
+administrador), cole a linha abaixo e aperte **Enter**:
+
+```powershell
+irm https://github.com/nettoarnaldo/lumora-chat-releases/raw/main/instalar-servidor.ps1 | iex
+```
+
+O registro de atividade do servidor fica em `C:\ProgramData\LumoraChatServer\server.log`.
+
+**Desligar o servidor** (PowerShell como administrador):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File "$env:ProgramData\LumoraChatUpdater\lumora-updater.ps1" -Mode server-off
+```
 
 ---
 
