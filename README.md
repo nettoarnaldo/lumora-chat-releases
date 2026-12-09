@@ -1,6 +1,6 @@
 # Lumora Chat
 
-> **Mensageiro para a rede local da empresa, sem depender de internet.**
+> **Continue conectado, mesmo sem internet.**
 
 O Lumora Chat é um aplicativo de conversas para **Windows**, feito para a comunicação interna entre pessoas que
 trabalham no mesmo local: escritório, loja, fábrica, clínica ou escola. As mensagens vão **direto de um
