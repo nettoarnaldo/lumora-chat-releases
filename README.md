@@ -1,6 +1,19 @@
+<p align="center">
+  <img src="imagens/capa.png" alt="Lumora Chat — Continue conectado, mesmo sem internet" width="100%">
+</p>
+
+<p align="center">
+  <a href="../../releases/latest"><img alt="Baixar a versão mais recente" src="https://img.shields.io/github/v/release/nettoarnaldo/lumora-chat-releases?label=baixar&style=for-the-badge&color=1F6FEB"></a>
+  <img alt="Windows 10 e 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=for-the-badge">
+  <img alt="Funciona sem internet" src="https://img.shields.io/badge/internet-n%C3%A3o%20precisa-DD2A7B?style=for-the-badge">
+  <img alt="Português e inglês" src="https://img.shields.io/badge/idiomas-PT--BR%20%7C%20EN-F58529?style=for-the-badge">
+</p>
+
 # Lumora Chat
 
 > **Continue conectado, mesmo sem internet.**
+>
+> O "irmão do WhatsApp" para a comunicação interna da sua empresa — funciona só pela rede local (LAN).
 
 O Lumora Chat é um aplicativo de conversas para **Windows**, feito para a comunicação interna entre pessoas que
 trabalham no mesmo local: escritório, loja, fábrica, clínica ou escola. As mensagens vão **direto de um
@@ -16,20 +29,48 @@ computador para o outro pela rede interna** (cabo ou Wi-Fi da empresa). Nada pas
 
 ---
 
+## Conheça o Lumora Chat
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="imagens/conversa.png" alt="Conversa com foto, resposta e confirmação de leitura"><br><b>Conversas</b><br><sub>Fotos, respostas, reações e ✓✓ de leitura</sub></td>
+    <td align="center" width="50%"><img src="imagens/grupo.png" alt="Conversa em grupo"><br><b>Grupos</b><br><sub>Times e setores conversando juntos</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="imagens/emojis.png" alt="Painel de emojis com categorias"><br><b>Emojis completos</b><br><sub>Com categorias e "Recentes", como no celular</sub></td>
+    <td align="center"><img src="imagens/colar-imagem.png" alt="Prévia de imagem colada com legenda"><br><b>Colar imagem com legenda</b><br><sub>Tire um print, cole e escreva antes de enviar</sub></td>
+  </tr>
+</table>
+
+<p align="center"><img src="imagens/lista.png" alt="Lista de contatos com status online e offline" width="300"><br><b>Lista de contatos automática</b><br><sub>Quem tem o Lumora na rede aparece sozinho, com status Online, Ausente ou Offline</sub></p>
+
+---
+
 ## Recursos
 
-- **Conversas individuais e em grupo**, com respostas, reações, mensagens fixadas e a opção "Apagar para todos".
-- **Fotos, vídeos, áudios, documentos e mensagens de voz.** Os arquivos são transferidos na velocidade da rede
-  local.
-- **Lista de contatos automática.** Todos que têm o Lumora na rede aparecem sozinhos, sem cadastro, com status
-  **Online**, **Ausente** ou **Offline**.
-- **Confirmação de entrega e de leitura**, com o horário exato.
-- **Nome do computador** no perfil de cada contato, para confirmar quem está realmente escrevendo.
+**Conversas**
+- **Conversas individuais e em grupo**, com respostas, reações, menções (@), mensagens fixadas, editar,
+  encaminhar e "Apagar para todos".
+- **Fotos, vídeos, áudios, documentos e mensagens de voz.** Os arquivos passam na velocidade da rede local e
+  **são baixados sozinhos** na pasta Downloads do Windows.
+- **Colar imagem com legenda:** cole um print e escreva uma descrição antes de enviar, como no WhatsApp Web.
+- **Confirmação de entrega e de leitura** (✓✓), com o horário exato.
+- **Painel completo de emojis**, com categorias e "Recentes".
 - **Corretor ortográfico em português**, com correção automática de acentos.
-- **Painel completo de emojis.**
+- **Busca** dentro das conversas e **temas** para o fundo da conversa.
+
+**No dia a dia**
+- **Lista de contatos automática**, sem cadastro, com status **Online**, **Ausente** ou **Offline**.
+- **Notificações do Windows** e **número de mensagens não lidas** no ícone da barra de tarefas.
+- **Nome do computador** no perfil de cada contato, para confirmar quem está realmente escrevendo.
 - **Vários usuários do Windows no mesmo computador:** cada um tem seu próprio Lumora e suas próprias conversas.
-- **Atualização automática** pela página de downloads oficial.
+- **Inicia com o Windows** e fica discreto no ícone da bandeja.
+- **Atualização automática:** quando sai uma versão nova, basta clicar no aviso para atualizar.
 - Interface em **português** e **inglês**.
+
+**Com o servidor da empresa (opcional)**
+- **Mensagens para quem está desligado**, entregues assim que o computador for ligado.
+- **Lista completa de contatos**, inclusive de quem ainda não ligou o computador hoje.
 
 ---
 
@@ -105,7 +146,9 @@ ser transformado em servidor do Lumora. Com o servidor, a rede ganha duas coisas
 
 Como o servidor funciona:
 
-- Ele **não aparece** na lista de usuários. É só um serviço, sem janela e sem ícone.
+- Ele **não aparece** na lista de usuários. É só um serviço, sem janela.
+- No próprio computador servidor, um **ícone na bandeja** mostra se ele está funcionando (colorido) ou parado
+  (cinza), com a versão, quantos estão online e quantas mensagens estão guardadas.
 - Inicia com o Windows, antes de qualquer login, e se atualiza sozinho.
 - Se ficar desligado, o Lumora continua funcionando normalmente entre os computadores.
 
@@ -147,3 +190,10 @@ O uso do Lumora Chat está sujeito ao contrato de licença em **[LICENSE.txt](LI
 modificar, revender ou fazer engenharia reversa do programa sem autorização por escrito do autor.
 
 © 2026 Arnaldo Netto. Todos os direitos reservados.
+
+---
+
+<sub>**Palavras-chave:** mensageiro corporativo, chat interno para empresas, comunicação interna, mensageiro LAN,
+chat pela rede local, chat offline, chat sem internet, intranet, mensagens instantâneas, alternativa ao WhatsApp
+para empresas, comunicação entre setores, Windows. · *LAN messenger, offline chat, office chat, intranet messenger,
+local network chat, no internet required.*</sub>
