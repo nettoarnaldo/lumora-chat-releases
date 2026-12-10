@@ -26,6 +26,12 @@ if (-not (Test-Path -LiteralPath $root)) { New-Item -ItemType Directory -Path $r
 [IO.File]::WriteAllText((Join-Path $root 'server.flag'), (Get-Date -Format 's'))
 
 # 2. baixa e instala a versao mais recente
+# Lumora must not be running here while it is installed (the server, or the status icon of whoever is logged on)
+Write-Host 'Parando o Lumora Chat neste computador...'
+Stop-ScheduledTask -TaskPath '\Lumora Chat\' -TaskName 'Servidor Lumora Chat' -ErrorAction SilentlyContinue
+Get-Process -Name 'Lumora Chat' -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
+Start-Sleep -Seconds 2
+
 $api = 'https://api.github.com/repos/nettoarnaldo/lumora-chat-releases/releases/latest'
 Write-Host 'Procurando a versao mais recente do Lumora Chat...'
 $rel = Invoke-RestMethod -Uri $api -Headers @{ 'User-Agent' = 'Lumora-Chat-Installer' }
