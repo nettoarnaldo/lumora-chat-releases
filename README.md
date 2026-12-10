@@ -5,8 +5,8 @@
 <p align="center">
   <a href="../../releases/latest"><img alt="Baixar a versão mais recente" src="https://img.shields.io/github/v/release/nettoarnaldo/lumora-chat-releases?label=baixar&style=for-the-badge&color=1F6FEB"></a>
   <img alt="Windows 10 e 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=for-the-badge">
-  <img alt="Funciona sem internet" src="https://img.shields.io/badge/internet-n%C3%A3o%20precisa-DD2A7B?style=for-the-badge">
-  <img alt="Português e inglês" src="https://img.shields.io/badge/idiomas-PT--BR%20%7C%20EN-F58529?style=for-the-badge">
+  <img alt="Funciona sem internet" src="https://img.shields.io/badge/internet-n%C3%A3o%20precisa-0A3FA8?style=for-the-badge">
+  <img alt="Português e inglês" src="https://img.shields.io/badge/idiomas-PT--BR%20%7C%20EN-58A6FF?style=for-the-badge">
 </p>
 
 # Lumora Chat
