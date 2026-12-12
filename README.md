@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img alt="Baixar a versão mais recente" src="https://img.shields.io/github/v/release/nettoarnaldo/lumora-chat-releases?label=baixar&style=for-the-badge&color=1F6FEB"></a>
+  <a href="../../releases/latest"><img alt="Baixar a versão mais recente" src="https://img.shields.io/github/v/release/nettoarnaldo/lumora-chat-releases?label=baixar&style=for-the-badge&color=9900CC"></a>
   <img alt="Windows 10 e 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=for-the-badge">
-  <img alt="Funciona sem internet" src="https://img.shields.io/badge/internet-n%C3%A3o%20precisa-0A3FA8?style=for-the-badge">
-  <img alt="Português e inglês" src="https://img.shields.io/badge/idiomas-PT--BR%20%7C%20EN-58A6FF?style=for-the-badge">
+  <img alt="Funciona sem internet" src="https://img.shields.io/badge/internet-n%C3%A3o%20precisa-DD2A7B?style=for-the-badge">
+  <img alt="Português e inglês" src="https://img.shields.io/badge/idiomas-PT--BR%20%7C%20EN-F58529?style=for-the-badge">
 </p>
 
 # Lumora Chat
@@ -40,6 +40,13 @@ computador para o outro pela rede interna** (cabo ou Wi-Fi da empresa). Nada pas
     <td align="center"><img src="imagens/emojis.png" alt="Painel de emojis com categorias"><br><b>Emojis completos</b><br><sub>Com categorias e "Recentes", como no celular</sub></td>
     <td align="center"><img src="imagens/colar-imagem.png" alt="Prévia de imagem colada com legenda"><br><b>Colar imagem com legenda</b><br><sub>Tire um print, cole e escreva antes de enviar</sub></td>
   </tr>
+  <tr>
+    <td align="center"><img src="imagens/unica.png" alt="Mensagem, foto e áudio de visualização única"><br><b>Visualização única</b><br><sub>Texto, foto, vídeo e áudio que só podem ser vistos ou ouvidos uma vez</sub></td>
+    <td align="center"><img src="imagens/audio.png" alt="Gravação de áudio pausada, com reprodução única ligada"><br><b>Áudio com pausa</b><br><sub>Pause, continue gravando e envie como reprodução única se quiser</sub></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img src="imagens/salvar.png" alt="Menu com a opção Salvar no computador" width="50%"><br><b>Você decide o que salvar</b><br><sub>Arquivos recebidos aparecem na conversa; só vão para o computador se você escolher "Salvar no computador"</sub></td>
+  </tr>
 </table>
 
 <p align="center"><img src="imagens/lista.png" alt="Lista de contatos com status online e offline" width="300"><br><b>Lista de contatos automática</b><br><sub>Quem tem o Lumora na rede aparece sozinho, com status Online, Ausente ou Offline</sub></p>
@@ -52,7 +59,11 @@ computador para o outro pela rede interna** (cabo ou Wi-Fi da empresa). Nada pas
 - **Conversas individuais e em grupo**, com respostas, reações, menções (@), mensagens fixadas, editar,
   encaminhar e "Apagar para todos".
 - **Fotos, vídeos, áudios, documentos e mensagens de voz.** Os arquivos passam na velocidade da rede local e
-  **são baixados sozinhos** na pasta Downloads do Windows.
+  aparecem direto na conversa, sem encher a pasta Downloads. Para guardar uma cópia, é só escolher
+  **"Salvar no computador"** e a pasta de destino. O que você envia não é copiado para lugar nenhum.
+- **Mensagens de voz com pausa:** pause a gravação, continue de onde parou ou descarte tudo na lixeira.
+- **Visualização única:** texto, foto, vídeo ou áudio que o destinatário só pode ver ou ouvir **uma vez**.
+  Depois disso, o conteúdo é apagado dos dois computadores, e quem enviou vê quando foi aberto.
 - **Colar imagem com legenda:** cole um print e escreva uma descrição antes de enviar, como no WhatsApp Web.
 - **Confirmação de entrega e de leitura** (✓✓), com o horário exato.
 - **Painel completo de emojis**, com categorias e "Recentes".
@@ -65,7 +76,8 @@ computador para o outro pela rede interna** (cabo ou Wi-Fi da empresa). Nada pas
 - **Nome do computador** no perfil de cada contato, para confirmar quem está realmente escrevendo.
 - **Vários usuários do Windows no mesmo computador:** cada um tem seu próprio Lumora e suas próprias conversas.
 - **Inicia com o Windows** e fica discreto no ícone da bandeja.
-- **Atualização automática:** quando sai uma versão nova, basta clicar no aviso para atualizar.
+- **Atualização automática e silenciosa:** a versão nova é instalada sozinha na próxima vez que o Windows
+  iniciar, sem avisos durante o processo.
 - Interface em **português** e **inglês**.
 
 **Com o servidor da empresa (opcional)**
@@ -80,6 +92,9 @@ computador para o outro pela rede interna** (cabo ou Wi-Fi da empresa). Nada pas
 - **Conexões criptografadas:** a conversa entre dois computadores é protegida (TLS), e cada computador tem a
   sua própria identidade digital. Isso impede que outro computador se passe por um colega.
 - **Histórico opcional:** cada pessoa escolhe nas Configurações se as conversas ficam salvas no computador.
+  Com o histórico desligado, os arquivos recebidos na conversa também são apagados ao fechá-la.
+- **Visualização única protegida:** o conteúdo fica guardado de forma criptografada até ser aberto, abre só
+  na memória e é apagado em seguida.
 - O **servidor da empresa** (opcional, veja abaixo) guarda as mensagens de quem está desligado **criptografadas
   para o destinatário**. Nem quem administra o servidor consegue ler o conteúdo.
 
@@ -123,10 +138,12 @@ pode desligar isso em **Configurações › Iniciar com o Windows**.
 
 ## Atualizações automáticas
 
-- O Lumora verifica esta página periodicamente. Quando encontra uma versão nova, baixa o instalador e avisa com
-  uma notificação do Windows.
+- O Lumora verifica esta página periodicamente. Quando encontra uma versão nova, baixa o instalador **em
+  silêncio**, sem notificações.
 - A atualização é instalada sozinha na próxima vez que o computador for ligado ou o Lumora for aberto. Conversas
   e configurações são mantidas.
+- Depois de atualizado, aparece um único aviso rápido: **"O Lumora Chat foi atualizado para a versão X"**. Ele
+  some sozinho e não fica guardado na central de notificações.
 - Para atualizar na hora: **Configurações › Buscar atualização** ou botão direito no ícone da bandeja. Quando
   houver versão nova, a opção muda para **"Atualizar agora"**.
 - Para desligar: **Configurações › Atualizações automáticas**.
@@ -151,6 +168,10 @@ Como o servidor funciona:
   (cinza), com a versão, quantos estão online e quantas mensagens estão guardadas.
 - Inicia com o Windows, antes de qualquer login, e se atualiza sozinho.
 - Se ficar desligado, o Lumora continua funcionando normalmente entre os computadores.
+- **Painel do servidor** (botão direito no ícone do servidor → **Painel do servidor…**), protegido por senha:
+  mostra os computadores da empresa e a versão do Lumora de cada um, permite **atualizar os desatualizados**
+  na hora (a instalação acontece em silêncio, quando o computador fica um minuto sem uso) e define se as
+  pessoas podem salvar o histórico de conversas.
 
 **Instalar no servidor:** abra o **PowerShell como administrador** (botão direito → Executar como
 administrador), cole a linha abaixo e aperte **Enter**:
