@@ -170,7 +170,7 @@ Como o servidor funciona:
 - Se ficar desligado, o Lumora continua funcionando normalmente entre os computadores.
 - **Painel do servidor** (botão direito no ícone do servidor → **Painel do servidor…**), protegido por senha:
   mostra os computadores da empresa e a versão do Lumora de cada um, permite **atualizar os desatualizados**
-  na hora (a instalação acontece em silêncio, quando o computador fica um minuto sem uso) e define se as
+  na hora (a instalação acontece em silêncio, quando o computador fica ocioso: 5 minutos sem mouse e teclado, ou bloqueado) e define se as
   pessoas podem salvar o histórico de conversas.
 
 **Instalar no servidor:** abra o **PowerShell como administrador** (botão direito → Executar como
