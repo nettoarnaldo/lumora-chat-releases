@@ -45,7 +45,8 @@ computador para o outro pela rede interna** (cabo ou Wi-Fi da empresa). Nada pas
     <td align="center"><img src="imagens/audio.png" alt="Gravação de áudio pausada, com reprodução única ligada"><br><b>Áudio com pausa</b><br><sub>Pause, continue gravando e envie como reprodução única se quiser</sub></td>
   </tr>
   <tr>
-    <td align="center" colspan="2"><img src="imagens/salvar.png" alt="Menu com a opção Salvar no computador" width="50%"><br><b>Você decide o que salvar</b><br><sub>Arquivos recebidos aparecem na conversa; só vão para o computador se você escolher "Salvar no computador"</sub></td>
+    <td align="center"><img src="imagens/enquete.png" alt="Enquete num grupo com os votos"><br><b>Enquetes nos grupos</b><br><sub>Todos votam e veem o resultado na hora</sub></td>
+    <td align="center"><img src="imagens/salvar.png" alt="Menu com a opção Salvar no computador"><br><b>Você decide o que salvar</b><br><sub>Arquivos recebidos aparecem na conversa; só vão para o computador se você escolher "Salvar no computador"</sub></td>
   </tr>
 </table>
 
@@ -62,6 +63,18 @@ computador para o outro pela rede interna** (cabo ou Wi-Fi da empresa). Nada pas
   aparecem direto na conversa, sem encher a pasta Downloads. Para guardar uma cópia, é só escolher
   **"Salvar no computador"** e a pasta de destino. O que você envia não é copiado para lugar nenhum.
 - **Mensagens de voz com pausa:** pause a gravação, continue de onde parou ou descarte tudo na lixeira.
+  Ouça em **1x, 1,5x ou 2x**, e o áudio seguinte toca sozinho quando o anterior termina.
+- **Enquetes nos grupos:** uma pergunta com até 12 opções, com uma ou várias respostas. Todos veem o resultado na
+  hora e quem votou em cada opção.
+- **Enviar mais tarde:** clique com o botão direito no botão de enviar e escolha a data e a hora da mensagem.
+- **Mensagens favoritas:** marque com uma estrela as mensagens importantes (uma senha, um pedido, um endereço) e
+  encontre todas numa lista. Disponível quando o histórico está sendo salvo.
+- **Selecionar várias mensagens** para copiar, favoritar, encaminhar ou apagar de uma vez.
+- **Responder em particular:** responda a mensagem de alguém do grupo direto na conversa com essa pessoa.
+- **Rascunho guardado:** o texto que você começou a escrever continua lá, mesmo se o Lumora fechar, e aparece como
+  "Rascunho:" na lista de contatos.
+- **"Mensagens não lidas":** a conversa abre onde as mensagens novas começam, e um botão leva de volta à mais
+  recente quando você está lendo mensagens antigas.
 - **Visualização única:** texto, foto, vídeo ou áudio que o destinatário só pode ver ou ouvir **uma vez**.
   Depois disso, o conteúdo é apagado dos dois computadores, e quem enviou vê quando foi aberto.
 - **Colar imagem com legenda:** cole um print e escreva uma descrição antes de enviar, como no WhatsApp Web.
