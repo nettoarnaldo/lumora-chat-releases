@@ -70,6 +70,12 @@ computador para o outro pela rede interna** (cabo ou Wi-Fi da empresa). Nada pas
 - **Mensagens favoritas:** marque com uma estrela as mensagens importantes (uma senha, um pedido, um endereço) e
   encontre todas numa lista. Disponível quando o histórico está sendo salvo.
 - **Selecionar várias mensagens** para copiar, favoritar, encaminhar ou apagar de uma vez.
+- **Mensagem urgente:** clique com o botão direito no botão de enviar e escolha "Enviar como urgente". O aviso
+  volta a cada 2 minutos, por até 20 minutos, até a mensagem ser lida.
+- **Chamar a atenção:** faz a janela da outra pessoa tremer, com um som, como no antigo MSN. É ligado ou
+  desligado para todos pelo Painel do servidor.
+- **Avisar quando ficar disponível:** clique com o botão direito num contato que está em reunião, no almoço ou
+  ausente, e o Lumora avisa quando ele ficar disponível.
 - **Responder em particular:** responda a mensagem de alguém do grupo direto na conversa com essa pessoa.
 - **Rascunho guardado:** o texto que você começou a escrever continua lá, mesmo se o Lumora fechar, e aparece como
   "Rascunho:" na lista de contatos.
@@ -184,7 +190,7 @@ Como o servidor funciona:
 - **Painel do servidor** (botão direito no ícone do servidor → **Painel do servidor…**), protegido por senha:
   mostra os computadores da empresa e a versão do Lumora de cada um, permite **atualizar os desatualizados**
   na hora (a instalação acontece em silêncio, quando o computador fica ocioso: 5 minutos sem mouse e teclado, ou bloqueado) e define se as
-  pessoas podem salvar o histórico de conversas.
+  pessoas podem salvar o histórico de conversas e se o "Chamar a atenção" fica ligado para todos.
 
 **Instalar no servidor:** abra o **PowerShell como administrador** (botão direito → Executar como
 administrador), cole a linha abaixo e aperte **Enter**:
