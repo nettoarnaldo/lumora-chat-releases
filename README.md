@@ -187,7 +187,7 @@ Como o servidor funciona:
   (cinza), com a versão, quantos estão online e quantas mensagens estão guardadas.
 - Inicia com o Windows, antes de qualquer login, e se atualiza sozinho.
 - Se ficar desligado, o Lumora continua funcionando normalmente entre os computadores.
-- **Painel do servidor** (botão direito no ícone do servidor → **Painel do servidor…**), protegido por senha:
+- **Painel do servidor** (botão direito no ícone do servidor → **Painel do servidor…**), protegido por senha (avisa quando o Caps Lock está ativado ao digitar a senha):
   mostra os computadores da empresa e a versão do Lumora de cada um, permite **atualizar os desatualizados**
   na hora (a instalação acontece em silêncio, quando o computador fica ocioso, 5 minutos sem mouse e teclado ou bloqueado, e sem nenhuma janela de conversa aberta) e define se as
   pessoas podem salvar o histórico de conversas e se o "Chamar a atenção" fica ligado para todos.
