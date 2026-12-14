@@ -45,7 +45,7 @@ computador para o outro pela rede interna** (cabo ou Wi-Fi da empresa). Nada pas
     <td align="center"><img src="imagens/audio.png" alt="Gravação de áudio pausada, com reprodução única ligada"><br><b>Áudio com pausa</b><br><sub>Pause, continue gravando e envie como reprodução única se quiser</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="imagens/enquete.png" alt="Enquete num grupo com os votos"><br><b>Enquetes nos grupos</b><br><sub>Todos votam e veem o resultado na hora</sub></td>
+    <td align="center"><img src="imagens/enquete.png" alt="Enquete num grupo com os votos"><br><b>Enquetes</b><br><sub>Nos grupos e nas conversas individuais: todos votam e veem o resultado na hora</sub></td>
     <td align="center"><img src="imagens/salvar.png" alt="Menu com a opção Salvar no computador"><br><b>Você decide o que salvar</b><br><sub>Arquivos recebidos aparecem na conversa; só vão para o computador se você escolher "Salvar no computador"</sub></td>
   </tr>
 </table>
@@ -64,7 +64,7 @@ computador para o outro pela rede interna** (cabo ou Wi-Fi da empresa). Nada pas
   **"Salvar no computador"** e a pasta de destino. O que você envia não é copiado para lugar nenhum.
 - **Mensagens de voz com pausa:** pause a gravação, continue de onde parou ou descarte tudo na lixeira.
   Ouça em **1x, 1,5x ou 2x**, e o áudio seguinte toca sozinho quando o anterior termina.
-- **Enquetes nos grupos:** uma pergunta com até 12 opções, com uma ou várias respostas. Todos veem o resultado na
+- **Enquetes:** nos grupos e nas conversas individuais, uma pergunta com até 12 opções, com uma ou várias respostas. Todos veem o resultado na
   hora e quem votou em cada opção.
 - **Enviar mais tarde:** clique com o botão direito no botão de enviar e escolha a data e a hora da mensagem.
 - **Mensagens favoritas:** marque com uma estrela as mensagens importantes (uma senha, um pedido, um endereço) e
