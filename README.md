@@ -24,6 +24,7 @@ computador para o outro pela rede interna** (cabo ou Wi-Fi da empresa). Nada pas
 - Conversar com os colegas mesmo quando a internet cai ou está lenta.
 - Manter as conversas internas **dentro da empresa**, sem depender de WhatsApp, e-mail ou serviços de terceiros.
 - Substituir o "vai lá na sala dele perguntar" por uma mensagem rápida, com aviso na tela.
+- **Ligar para um colega, mostrar a sua tela ou ajudar alguém à distância**, tudo pela rede da empresa.
 
 > O Lumora Chat **não** conversa com pessoas fora da rede da empresa. Ele foi feito para comunicação interna.
 
@@ -35,6 +36,14 @@ computador para o outro pela rede interna** (cabo ou Wi-Fi da empresa). Nada pas
   <tr>
     <td align="center" width="50%"><img src="imagens/conversa.png" alt="Conversa com foto, resposta e confirmação de leitura"><br><b>Conversas</b><br><sub>Fotos, respostas, reações e ✓✓ de leitura</sub></td>
     <td align="center" width="50%"><img src="imagens/grupo.png" alt="Conversa em grupo"><br><b>Grupos</b><br><sub>Times e setores conversando juntos</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="imagens/chamada.png" alt="Janela de chamada de voz e aviso de chamada recebida"><br><b>Chamada de voz</b><br><sub>Ligue para um colega pela rede local, sem internet</sub></td>
+    <td align="center"><img src="imagens/chamada-registro.png" alt="Conversa com o registro das chamadas de voz"><br><b>Registro das chamadas</b><br><sub>Duração e chamadas perdidas na conversa; um clique liga de novo</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="imagens/tela.png" alt="Tela de um colega sendo assistida, e a barra de quem compartilha"><br><b>Compartilhar a tela</b><br><sub>Quem mostra vê sempre quem está assistindo e para quando quiser</sub></td>
+    <td align="center"><img src="imagens/tela-menu.png" alt="Opções de tela no topo da conversa"><br><b>Tudo no topo da conversa</b><br><sub>Ligar, mostrar a tela, solicitar a do colega e pesquisar, com um clique</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="imagens/emojis.png" alt="Painel de emojis com categorias"><br><b>Emojis completos</b><br><sub>Com categorias e "Recentes", como no celular</sub></td>
@@ -89,6 +98,22 @@ computador para o outro pela rede interna** (cabo ou Wi-Fi da empresa). Nada pas
 - **Corretor ortográfico em português**, com correção automática de acentos.
 - **Busca** dentro das conversas e **temas** para o fundo da conversa.
 
+**Chamada de voz**
+- **Ligue para um colega** pelo ícone do telefone, no topo da conversa. A voz vai direto de um computador para o
+  outro, pela rede local, e nada é gravado. Basta ter microfone e fone ou caixa de som.
+- **Registro na conversa,** como no WhatsApp: duração, recusada, sem resposta ou perdida. Clique no registro para
+  ligar de novo.
+- **Silenciar o microfone** durante a chamada; a outra pessoa é avisada.
+- Dá para conversar por voz e compartilhar a tela **ao mesmo tempo**.
+
+**Compartilhar a tela e controle remoto**
+- **Mostre a sua tela** para um colega. Ele precisa aceitar, e uma barra mostra o tempo todo quem está vendo.
+- **Solicite a tela de um colega.** Nada aparece antes de ele aceitar.
+- **Controle remoto:** deixe o colega usar o mouse e o teclado do seu computador para ajudar você. Você permite,
+  retira quando quiser, e o seu mouse sempre tem prioridade. Só funciona se a empresa liberar no Painel do servidor.
+- Com dois ou mais monitores, você escolhe qual mostrar. Quem assiste pode usar a tela cheia.
+- O compartilhamento termina sozinho ao bloquear o computador, sair do Lumora ou cair a conexão.
+
 **No dia a dia**
 - **Lista de contatos automática**, sem cadastro, com status **Online**, **Ausente** ou **Offline**.
 - **Notificações do Windows** e **número de mensagens não lidas** no ícone da barra de tarefas.
@@ -110,6 +135,8 @@ computador para o outro pela rede interna** (cabo ou Wi-Fi da empresa). Nada pas
 - **Sem contas, sem senhas, sem internet.** O Lumora não envia dados para fora da rede da empresa.
 - **Conexões criptografadas:** a conversa entre dois computadores é protegida (TLS), e cada computador tem a
   sua própria identidade digital. Isso impede que outro computador se passe por um colega.
+- **Chamadas e tela também criptografadas:** vão direto entre os dois computadores e só começam depois que a outra
+  pessoa aceita. O Lumora não grava nem a voz nem a imagem.
 - **Histórico opcional:** cada pessoa escolhe nas Configurações se as conversas ficam salvas no computador.
   Com o histórico desligado, os arquivos recebidos na conversa também são apagados ao fechá-la.
 - **Visualização única protegida:** o conteúdo fica guardado de forma criptografada até ser aberto, abre só
@@ -190,7 +217,8 @@ Como o servidor funciona:
 - **Painel do servidor** (botão direito no ícone do servidor → **Painel do servidor…**), protegido por senha (avisa quando o Caps Lock está ativado ao digitar a senha):
   mostra os computadores da empresa e a versão do Lumora de cada um, permite **atualizar os desatualizados**
   na hora (a instalação acontece em silêncio, quando o computador fica ocioso, 5 minutos sem mouse e teclado ou bloqueado, e sem nenhuma janela de conversa aberta) e define se as
-  pessoas podem salvar o histórico de conversas e se o "Chamar a atenção" fica ligado para todos.
+  pessoas podem salvar o histórico de conversas. Também liga ou desliga, para todos: o **"Chamar a atenção"**, o
+  **controle remoto** (vem desligado) e a opção **"Sair"** do Lumora.
 
 **Instalar no servidor:** abra o **PowerShell como administrador** (botão direito → Executar como
 administrador), cole a linha abaixo e aperte **Enter**:
@@ -219,6 +247,14 @@ mesma rede interna (por exemplo, por VPN).
 Confira se os dois computadores estão na mesma rede. Depois, use **Configurações › Diagnóstico de rede** e
 **Verificar faixa de rede**. Algumas redes Wi-Fi de visitantes bloqueiam a comunicação entre computadores.
 
+**Por que o telefone ou a tela aparecem apagados na conversa?**
+A pessoa está offline ou usa uma versão antiga do Lumora. Pare o mouse sobre o ícone para ver o motivo. As chamadas
+de voz precisam da versão 8.3.0 ou mais nova nos dois computadores. Nos grupos, essas funções não existem.
+
+**Ninguém me ouve na chamada. O que fazer?**
+O Lumora usa o microfone padrão do Windows. Confira em **Configurações do Windows › Sistema › Som** se o microfone
+certo está escolhido e, em **Privacidade › Microfone**, se os aplicativos da área de trabalho têm permissão.
+
 **O código-fonte está disponível?**
 Não. Esta página guarda apenas os **downloads oficiais** e as instruções de instalação.
 
@@ -234,6 +270,6 @@ modificar, revender ou fazer engenharia reversa do programa sem autorização po
 ---
 
 <sub>**Palavras-chave:** mensageiro corporativo, chat interno para empresas, comunicação interna, mensageiro LAN,
-chat pela rede local, chat offline, chat sem internet, intranet, mensagens instantâneas, alternativa ao WhatsApp
+chat pela rede local, chamada de voz pela rede local, compartilhar tela, acesso remoto na rede local, chat offline, chat sem internet, intranet, mensagens instantâneas, alternativa ao WhatsApp
 para empresas, comunicação entre setores, Windows. · *LAN messenger, offline chat, office chat, intranet messenger,
 local network chat, no internet required.*</sub>
