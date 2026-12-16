@@ -34,7 +34,7 @@ computador para o outro pela rede interna** (cabo ou Wi-Fi da empresa). Nada pas
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="imagens/conversa.png" alt="Conversa com foto, resposta e confirmação de leitura"><br><b>Conversas</b><br><sub>Fotos, respostas, reações e ✓✓ de leitura</sub></td>
+    <td align="center" width="50%"><img src="imagens/conversa.png" alt="Conversa com a foto de uma camisa polo amarela com gola azul-marinho, resposta e confirmação de leitura"><br><b>Conversas</b><br><sub>Fotos, respostas, reações e ✓✓ de leitura</sub></td>
     <td align="center" width="50%"><img src="imagens/grupo.png" alt="Conversa em grupo"><br><b>Grupos</b><br><sub>Times e setores conversando juntos</sub></td>
   </tr>
   <tr>
@@ -55,7 +55,7 @@ computador para o outro pela rede interna** (cabo ou Wi-Fi da empresa). Nada pas
   </tr>
   <tr>
     <td align="center"><img src="imagens/enquete.png" alt="Enquete num grupo com os votos"><br><b>Enquetes</b><br><sub>Nos grupos e nas conversas individuais: todos votam e veem o resultado na hora</sub></td>
-    <td align="center"><img src="imagens/salvar.png" alt="Menu com a opção Salvar no computador"><br><b>Você decide o que salvar</b><br><sub>Arquivos recebidos aparecem na conversa; só vão para o computador se você escolher "Salvar no computador"</sub></td>
+    <td align="center"><img src="imagens/salvar.png" alt="Foto da camisa polo amarela na conversa e o menu com a opção Salvar no computador"><br><b>Você decide o que salvar</b><br><sub>Arquivos recebidos aparecem na conversa; só vão para o computador se você escolher "Salvar no computador"</sub></td>
   </tr>
 </table>
 
