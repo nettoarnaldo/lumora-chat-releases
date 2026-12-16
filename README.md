@@ -95,7 +95,7 @@ computador para o outro pela rede interna** (cabo ou Wi-Fi da empresa). Nada pas
 - **Colar imagem com legenda:** cole um print e escreva uma descrição antes de enviar, como no WhatsApp Web.
 - **Confirmação de entrega e de leitura** (✓✓), com o horário exato.
 - **Painel completo de emojis**, com categorias e "Recentes".
-- **Corretor ortográfico em português**, com correção automática de acentos.
+- **Correção automática de acentos** em português: "nao" vira "não" enquanto você digita.
 - **Busca** dentro das conversas e **temas** para o fundo da conversa.
 
 **Chamada de voz**
