@@ -190,8 +190,8 @@ pode desligar isso em **Configurações › Iniciar com o Windows**.
   silêncio**, sem notificações.
 - A atualização é instalada sozinha na próxima vez que o computador for ligado ou o Lumora for aberto. Conversas
   e configurações são mantidas.
-- Depois de atualizado, aparece um único aviso rápido: **"O Lumora Chat foi atualizado para a versão X"**. Ele
-  some sozinho e não fica guardado na central de notificações.
+- A atualização automática é silenciosa. Só quando você mesmo clica em **"Atualizar agora"** aparece, no final, um
+  aviso rápido: **"O Lumora Chat foi atualizado para a versão X"**. Ele some sozinho.
 - Para atualizar na hora: **Configurações › Buscar atualização** ou botão direito no ícone da bandeja. Quando
   houver versão nova, a opção muda para **"Atualizar agora"**.
 - Para desligar: **Configurações › Atualizações automáticas**. Com o servidor da empresa, quem decide é o
