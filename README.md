@@ -115,6 +115,8 @@ computador para o outro pela rede interna** (cabo ou Wi-Fi da empresa). Nada pas
 - O compartilhamento termina sozinho ao bloquear o computador, sair do Lumora ou cair a conexão.
 
 **No dia a dia**
+- **Fixados no topo:** fixe pessoas e grupos importantes; eles ficam sempre no começo da lista, na ordem em que
+  foram fixados.
 - **Lista de contatos automática**, sem cadastro, com status **Online**, **Ausente** ou **Offline**.
 - **Notificações do Windows** e **número de mensagens não lidas** no ícone da barra de tarefas.
 - **Nome do computador** no perfil de cada contato, para confirmar quem está realmente escrevendo.
@@ -192,7 +194,8 @@ pode desligar isso em **Configurações › Iniciar com o Windows**.
   some sozinho e não fica guardado na central de notificações.
 - Para atualizar na hora: **Configurações › Buscar atualização** ou botão direito no ícone da bandeja. Quando
   houver versão nova, a opção muda para **"Atualizar agora"**.
-- Para desligar: **Configurações › Atualizações automáticas**.
+- Para desligar: **Configurações › Atualizações automáticas**. Com o servidor da empresa, quem decide é o
+  administrador, no **Painel do servidor**, e vale para todos os computadores.
 
 ---
 
