@@ -86,6 +86,11 @@ computador para o outro pela rede interna** (cabo ou Wi-Fi da empresa). Nada pas
 - **Avisar quando ficar disponível:** clique com o botão direito num contato que está em reunião, no almoço ou
   ausente, e o Lumora avisa quando ele ficar disponível.
 - **Responder em particular:** responda a mensagem de alguém do grupo direto na conversa com essa pessoa.
+- **Grupos de avisos e descrição:** em "Editar grupo", escreva para que serve o grupo e, se quiser, deixe só os
+  administradores enviarem mensagens (os outros leem, reagem e votam nas enquetes). A conversa do grupo mostra quem
+  entrou, saiu, foi removido ou virou administrador.
+- **Lista de transmissão:** escreva uma vez e a mensagem chega a várias pessoas, cada uma no particular, como se fosse
+  só para ela. Ninguém vê a lista nem os outros destinatários.
 - **Rascunho guardado:** o texto que você começou a escrever continua lá, mesmo se o Lumora fechar, e aparece como
   "Rascunho:" na lista de contatos.
 - **"Mensagens não lidas":** a conversa abre onde as mensagens novas começam, e um botão leva de volta à mais
@@ -118,6 +123,7 @@ computador para o outro pela rede interna** (cabo ou Wi-Fi da empresa). Nada pas
 - **Fixados no topo:** fixe pessoas e grupos importantes; eles ficam sempre no começo da lista, na ordem em que
   foram fixados.
 - **Lista de contatos automática**, sem cadastro, com status **Online**, **Ausente** ou **Offline**.
+- **Recado:** uma frase curta que todos veem na lista de contatos, como "De férias até 05/01".
 - **Notificações do Windows** e **número de mensagens não lidas** no ícone da barra de tarefas.
 - **Nome do computador** no perfil de cada contato, para confirmar quem está realmente escrevendo.
 - **Vários usuários do Windows no mesmo computador:** cada um tem seu próprio Lumora e suas próprias conversas.
