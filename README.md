@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="imagens/capa.png" alt="Lumora Chat — Sempre conectado, mesmo sem internet!" width="100%">
+  <img src="imagens/capa.png" alt="Lumora Chat — Sempre conectado, mesmo sem internet." width="100%">
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 
 # Lumora Chat
 
-> **Sempre conectado, mesmo sem internet!**
+> **Sempre conectado, mesmo sem internet.**
 >
 > O "irmão do WhatsApp" para a comunicação interna da sua empresa — funciona só pela rede local (LAN).
 
